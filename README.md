@@ -2,8 +2,11 @@
 
 Guia local, passo a passo e com spoilers, da Voidmania (Nightmare Rift) do PokeXGames: pré-requisitos, como conseguir o Voidmania Rift Crystal (capturas, Strange Ores, itens de giants, Black Star Pieces e crafts), a rift inteira (caminhos, orbes, contenção, Base Galáctica, Alakazam, Saturn, Distortion World e Giratina), recompensas, baús secretos, Turnback Cave e o estado atual segundo a comunidade.
 
+Publicado em https://vitorluizc.github.io/pxg-voidmania-guide/ (GitHub Pages, deploy da pasta `public/` pelo workflow `.github/workflows/pages.yml` a cada push na `main`). Este repositório também é submódulo de `packages/voidmania-guide` no monorepo `pokexgames-tools`.
+
 ```bash
-npm run start:voidmania   # na raiz; ou node server.mjs [porta] aqui. http://127.0.0.1:8082/
+npm run start:voidmania   # no monorepo, na raiz; ou, aqui: node server.mjs [porta]. http://127.0.0.1:8082/
+npm install               # só para os testes (puppeteer-core), fora do monorepo
 npm test
 ```
 
