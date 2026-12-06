@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guia da Voidmania | PXG Tools</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div>
+        <h1>Guia da Voidmania</h1>
+        <p class="muted">Passo a passo com spoilers, recompensas, itens e dicas de jogadores. Dados da wiki e do fórum do PokeXGames, atualizados em <span id="updated"></span>.</p>
+      </div>
+      <div class="actions">
+        <label class="check"><input autocomplete="off" type="checkbox" id="reveal"> Mostrar todos os spoilers</label>
+        <button class="btn" type="button" id="reset">Limpar progresso</button>
+      </div>
+    </header>
+    <noscript><p class="warn">Ative o JavaScript para ver o guia.</p></noscript>
+
+    <section class="panel overview" aria-label="Resumo">
+      <dl class="facts">
+        <dt>Level</dt><dd>525 (Nightmare World 80)</dd>
+        <dt>Pré-requisito</dt><dd>Dimensional Mountain Quest e Griseous Orb na bag</dd>
+        <dt>Entrada</dt><dd>Voidmania Rift Crystal, craftado na Styx's Workshop (Alakazam's Lair)</dd>
+        <dt>1ª conclusão</dt><dd>75kk EXP, 1,1kk NW EXP e Team Galactic Suitcase</dd>
+        <dt>Depois</dt><dd>15kk EXP, 100k NW EXP e itens por conclusão; Turnback Cave semanal</dd>
+      </dl>
+      <div class="progress">
+        <p id="progress-text" role="status"></p>
+        <progress id="progress" max="1" value="0"></progress>
+      </div>
+    </section>
+
+    <div class="split">
+      <nav class="panel toc" aria-label="Etapas" id="toc"></nav>
+      <main id="guide" class="guide"></main>
+    </div>
+
+    <footer class="panel sources">
+      <h2>Fontes</h2>
+      <ul id="sources"></ul>
+      <p class="muted small">Etiquetas: <span class="badge wiki">wiki</span> informação da wiki oficial; <span class="badge forum">fórum</span> relato de jogador (pode estar desatualizado). Onde wiki e fórum divergem, o texto avisa. Confirme no jogo.</p>
+    </footer>
+  </div>
+</body>
+</html>

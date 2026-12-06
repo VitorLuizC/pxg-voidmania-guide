@@ -1,0 +1,11 @@
+{
+  "name": "@pxg-tools/voidmania-guide",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Guia passo a passo da Voidmania do PokeXGames, com spoilers, recompensas e dicas de jogadores",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\""
+  }
+}
