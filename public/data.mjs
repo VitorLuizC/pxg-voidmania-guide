@@ -619,7 +619,7 @@ export const PHASES = [
       {
         id: 'alakazam',
         title: 'Derrotar o Shiny Mega Alakazam',
-        summary: 'Psychic. Use Dark, Ghost ou Bug. É a parte mais difícil da rift: foque em desviar dos golpes marcados e use Galactic Shield Elixir para trocar de Pokémon.',
+        summary: 'Psychic. Use Dark, Ghost ou Bug. É a parte mais difícil da rift: foque em desviar dos movimentos marcados e use Galactic Shield Elixir para trocar de Pokémon.',
         sources: ['wiki', 'forum'],
         spoiler: [
           { k: 'ul', items: [
@@ -629,8 +629,8 @@ export const PHASES = [
             'Depois de causar algum dano, aparecem 4 teleporters. Cada um dá 8 segundos de imunidade e envia para outra arena; use para trocar de Pokémon e causar dano. Só vale 1x por teleporter.',
             'A batalha termina quando o Alakazam chega a 4% de vida.',
           ] },
-          { k: 'h', t: 'Golpes e mecânicas' },
-          { k: 'table', head: ['Golpe', 'O que faz', 'Como lidar'], rows: [
+          { k: 'h', t: 'Movimentos e mecânicas' },
+          { k: 'table', head: ['Movimento', 'O que faz', 'Como lidar'], rows: [
             ['Psybeam', 'Dano em área frontal', 'Saia da frente'],
             ['Psy Pulse', 'Vários Psy Pulses onde seu Pokémon está', 'Fique andando: não é atingido'],
             ['Psywave', 'Dano frontal e empurrão (Pokémon e jogador)', 'Evite a linha de frente'],
@@ -639,7 +639,7 @@ export const PHASES = [
             ['Illusion', 'Cria ilusões e fica imune até todas sumirem', 'Derrote as ilusões'],
             ['Rachadura', 'Dano contínuo muito forte no personagem', 'Fique em movimento'],
           ] },
-          { k: 'tip', t: 'Fique correndo durante a luta para desviar dos golpes Target.', from: 'Xandy, fórum 243029' },
+          { k: 'tip', t: 'Fique correndo durante a luta para desviar dos movimentos Target.', from: 'Xandy, fórum 243029' },
           { k: 'tip', t: 'Alolan Persian como tank e Zoroark com device para dano são os Pokémon mais citados para o Alakazam e o Giratina.', from: 'Xandy, abril de 2024' },
         ],
       },
@@ -653,8 +653,8 @@ export const PHASES = [
             'Você é movido para uma área com Galactic Medkit e Locker. Ajuste o time e clique na colher no centro do mapa.',
             'Durante a transição da cinemática, você fica imune por 12 segundos.',
             'Time do Saturn: Rhyperior, Shiny Gallade, Toxicroak, Shiny Crobat, Shiny Bronzong e Magmortar.',
-            'Rhyperior: passiva faz receber dano neutro de todos os golpes que seriam super efetivos.',
-            'Shiny Bronzong: passiva faz receber dano muito inefetivo de golpes Fire.',
+            'Rhyperior: passiva faz receber dano neutro de todos os movimentos que seriam super efetivos.',
+            'Shiny Bronzong: passiva faz receber dano muito inefetivo de movimentos Fire.',
           ] },
           { k: 'tip', t: 'Deixe o Pokémon em um canto da arena e fique do lado oposto. Sempre que trocar, use um Galactic Shield Elixir. É uma luta tranquila, mas a arena é pequena.', from: 'Wiki, Voidmania Rift - Shiny Mega Alakazam' },
           { k: 'tip', t: 'Depois do Alakazam um jogador viu dois portais: o da esquerda continua a quest até o NPC e o da direita parece voltar para Cerulean NW. Segundo outro jogador, o da direita é isca: uma cena impede de sair e você é obrigado a continuar.', from: 'R E I N H A R D e Nylleth, fórum 249417, fevereiro de 2025' },
@@ -701,11 +701,11 @@ export const PHASES = [
       {
         id: 'giratina',
         title: 'Enfrentar o Giratina',
-        summary: 'Basta bater até ele chegar a cerca de 89% de vida e sobreviver aos golpes. Seus movimentos voltam ao normal. Depois uma cinemática encerra a rift.',
+        summary: 'Basta bater até ele chegar a cerca de 89% de vida e sobreviver aos movimentos dele. Seus movimentos voltam ao normal. Depois uma cinemática encerra a rift.',
         sources: ['wiki', 'forum'],
         spoiler: [
           { k: 'p', t: 'Giratina aparece por uma fenda. Ao chegar perto de 89% da vida você é resgatado pelo Yamask do Professor Styx e, em seguida, pela Nyx com sua Mega Gardevoir. A fenda explode e você sai da cinemática.' },
-          { k: 'table', head: ['Golpe', 'Efeito', 'Como lidar'], rows: [
+          { k: 'table', head: ['Movimento', 'Efeito', 'Como lidar'], rows: [
             ['Shadow Ball', 'Esfera de energia em área frontal', 'Saia da frente'],
             ['Dragon Claw', 'Dano de curta distância', 'Mantenha distância'],
             ['Aura Sphere', 'Marca uma grande área; após 3 s causa dano contínuo (Pokémon e jogador)', 'Saia da área marcada'],
@@ -713,7 +713,7 @@ export const PHASES = [
             ['Shadow Claw', 'Teleporta a um canto e marca área à frente; derrota instantaneamente quem for atingido (dá HS)', 'Fique fora da área'],
             ['Dragon Breath', 'Dano em área frontal', 'Saia da frente'],
             ['Hex', 'Fica invulnerável por 5 s e causa dano em toda a arena (dá HS)', 'Procure um SQM seguro'],
-            ['Draco Meteor', 'Voa e fica invulnerável por 30 s com chuva de meteoros', 'Use poções e carregue o tempo dos golpes'],
+            ['Draco Meteor', 'Voa e fica invulnerável por 30 s com chuva de meteoros', 'Use poções e carregue o tempo dos movimentos'],
             ['Shadow Force', 'Some em um portal e reaparece com dano em grande área; derrota instantaneamente (dá HS)', 'Saia da área'],
           ] },
         ],
